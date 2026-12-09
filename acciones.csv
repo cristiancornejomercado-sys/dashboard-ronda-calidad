@@ -1,16 +1,16 @@
 ﻿Site;Área;Hallazgo;Acción;Estado
 Cochabamba;Picking;¿Los productos están limpios, sin presencia de polvo?;realizar 5s de zona picking en el cambio de turno ya que por el viento ingresó polvo a la zona picking;Cerrada
 Cochabamba;Reempaque;¿Los productos están organizados en las áreas demarcadas?;Falta pintar las paletas para diferenciar productos que se pueden reempacar y no se puede reempacar;Cerrada
-Montero;Picking;¿El piso del área de Picking está limpio y sin basura?;Realizar limpieza con Karcher;Pendiente
-Montero;Picking;¿Los productos están limpios, sin presencia de polvo?;Desempolvar productos con exceso de polvo;Pendiente
-Montero;Picking;¿Los pallets de madera están en buenas condiciones (sin roturas) en el Picking?;Cambiar pallet de Huari 300;Pendiente
-Montero;Estiba;¿Todos los pallets están alineados y sin inclinación?;Pallet de gaseosas ladeado;Pendiente
-Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;Gestion de alarma para aves;Pendiente
+Montero;Picking;¿El piso del área de Picking está limpio y sin basura?;Realizar limpieza con Karcher;Cerrada
+Montero;Picking;¿Los productos están limpios, sin presencia de polvo?;Desempolvar productos con exceso de polvo;Cerrada
+Montero;Picking;¿Los pallets de madera están en buenas condiciones (sin roturas) en el Picking?;Cambiar pallet de Huari 300;Cerrada
+Montero;Estiba;¿Todos los pallets están alineados y sin inclinación?;Pallet de gaseosas ladeado;Cerrada
+Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;Gestion de alarma para aves;Cerrada
 El Alto;Picking;¿Los productos están sin film stretch?;deben de estar con film strech por que es su sujeccion no pomdemos sacar los films de las paletas ;Pendiente
-Montero;Picking;¿El piso del área de Picking está limpio y sin basura?;Limpiar pisos de picking fuertes vientos;Pendiente
-Montero;Picking;¿Los productos están limpios, sin presencia de polvo?;Desempolvar productos en picking ;Pendiente
-Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;Gestion de alarma para aves;Pendiente
-Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;Gestionar de alarma para aves ;Pendiente
+Montero;Picking;¿El piso del área de Picking está limpio y sin basura?;Limpiar pisos de picking fuertes vientos;Cerrada
+Montero;Picking;¿Los productos están limpios, sin presencia de polvo?;Desempolvar productos en picking ;Cerrada
+Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;Gestion de alarma para aves;Cerrada
+Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;Gestionar de alarma para aves ;Cerrada
 Trinidad;Picking;¿Los productos están limpios, sin presencia de polvo?;Refuerzo de uso de capuchones en estibas de picking;Pendiente
 Trinidad;Reempaque;¿Los productos están organizados en las áreas demarcadas?;Realizar traslado de productos reempacados a su respectiva estiba;Pendiente
 Oruro;Picking;¿Los pallets están en las áreas demarcadas?;Se habilitó un área para almacenar temporalmente por trabajos en picking;Pendiente
@@ -25,18 +25,18 @@ Cobija;Picking;¿Los pallets están en las áreas demarcadas?;Asignar un sector 
 Cobija;Picking;¿Los productos están limpios, sin presencia de polvo?;Compra sopladora industrial;Cerrada
 Cobija;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;Delimitar el area de reempaque;Pendiente
 Cochabamba;Picking;¿Los pallets están en las áreas demarcadas?;Definir lugares de pallets de devoluviones de mercado;Cerrada
-Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;Gestionando alarma para aves;Pendiente
+Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;Gestionando alarma para aves;Cerrada
 Montero;Picking;¿Todos los productos están dentro de la fecha de vencimiento y del plazo comercial?;Pallet con fecha errónea de frente estiba, solucionado;Cerrada
 Montero;Estiba;¿Los productos están limpios, sin presencia de polvo?;Realizar limpieza de productos (desempolvar ;Cerrada
-Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;Gestionar de alarma contra aves;Pendiente
-Montero;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;La regilla se quebró, ya en gestion;Pendiente
-Montero;Reempaque;¿El área de reempaque está limpia?;Limpieza de mueble de envases ;Pendiente
+Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;Gestionar de alarma contra aves;Cerrada
+Montero;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;La regilla se quebró, ya en gestion;Cerrada
+Montero;Reempaque;¿El área de reempaque está limpia?;Limpieza de mueble de envases ;Cerrada
 Cochabamba;Reempaque;¿El área de reempaque está limpia?;Se debe hacer 5s de la zona ya que se tiene termocontraible en el piso;Cerrada
 Sucre;Picking;¿Los productos están limpios, sin presencia de polvo?;Limpieza inmediata tras deteccion;Cerrada
 Riberalta;Picking;¿Los pallets están en las áreas demarcadas?;No esta demarcada...........................................................................;Pendiente
-Montero;Picking;¿Los pallets están en las áreas demarcadas?;Se moverá el pallet al lugar que esta designado ;Pendiente
-Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;Se realizará fumigación;Pendiente
-Montero;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;Gestionando cambio de cerradura;Pendiente
+Montero;Picking;¿Los pallets están en las áreas demarcadas?;Se moverá el pallet al lugar que esta designado ;Cerrada
+Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;Se realizará fumigación;Cerrada
+Montero;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;Gestionando cambio de cerradura;Cerrada
 Cobija;Picking;¿Los pallets están en las áreas demarcadas?;De marcar el area para las paletas;Pendiente
 Cobija;Estiba;¿Los productos están limpios, sin presencia de polvo?;Establecer una rutina con la sopladora industrial;Cerrada
 Cobija;Reempaque;¿Los productos en la estantería respetan el límite de seguridad y las reglas de apilamiento?;Gestionar una estanteria para la zona de reempaque;Pendiente
@@ -47,11 +47,11 @@ Cochabamba;Estiba;Si aplica, ¿los envases retornables RGB están encajados y/o 
 Oruro;Picking;¿Los pallets están en las áreas demarcadas?;se acomodo en el momento;Pendiente
 Oruro;Picking;¿Los pallets están libres de fugas, botellas rotas, microperforaciones o productos dañados?;se envio a reempaque;Pendiente
 Oruro;Estiba;¿El piso del almacén está limpio y sin basura?;se reforzo frecuencia de 5s;Pendiente
-Montero;Picking;¿El piso del área de Picking está limpio y sin basura?;Limpieza con equipo Karcher en picking ;Pendiente
-Montero;Picking;¿Los pallets están en las áreas demarcadas?;Colocar pallets en su lugar;Pendiente
-Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;Se están gestionando con proveedores alternativas;Pendiente
-Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;Gestión de alarma o pinzones para palomas;Pendiente
-Montero;Reempaque;¿El área de reempaque está libre de plagas y mosquitos?;Presencia de aves, en gestion ;Pendiente
+Montero;Picking;¿El piso del área de Picking está limpio y sin basura?;Limpieza con equipo Karcher en picking ;Cerrada
+Montero;Picking;¿Los pallets están en las áreas demarcadas?;Colocar pallets en su lugar;Cerrada
+Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;Se están gestionando con proveedores alternativas;Cerrada
+Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;Gestión de alarma o pinzones para palomas;Cerrada
+Montero;Reempaque;¿El área de reempaque está libre de plagas y mosquitos?;Presencia de aves, en gestion ;Cerrada
 El Alto;Estiba;¿Todos los pallets están en las áreas demarcadas?;Solicitar la demar acion si corresponde ;Pendiente
 Yacuiba;Picking;¿Los pallets están en las áreas demarcadas?;Revisar el Layout de bodega para optimizar espacios;Pendiente
 Cobija;Picking;¿Los pallets están en las áreas demarcadas?;Designar un sector para las paletas dentro de picking;Pendiente
@@ -70,18 +70,18 @@ Potosí;Estiba;¿Los productos están limpios, sin presencia de polvo?;Ralizar 5
 Tarija;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;Limpiar la telaraña de picking;Pendiente
 Tarija;Estiba;¿Los pallets estan identificados (SKU, Fecha de vencimiento, lote, etc)?;Se etiquetaran las paletas por el auxiliar;Pendiente
 Tarija;Estiba;¿Estan funcionando correctamente los termometros del almacen?;Colocar termómetro al almacén central de sémola;Pendiente
-Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;En gestión  colocado de pinzones para aves;En Proceso
-Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;En gestión pinzones para aves;Pendiente
-Montero;Reempaque;¿Todos los productos en la estantería están dentro del plazo de comercialización?;Producto con fecha de bloqueo de hoy, en gestión el derrame;Pendiente
+Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;En gestión  colocado de pinzones para aves;Cerrada
+Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;En gestión pinzones para aves;Cerrada
+Montero;Reempaque;¿Todos los productos en la estantería están dentro del plazo de comercialización?;Producto con fecha de bloqueo de hoy, en gestión el derrame;Cerrada
 Riberalta;Estiba;¿Los productos están limpios, sin presencia de polvo?;PRECISAMOS CAPUCHONES DE POLVO.............................;Pendiente
 El Alto;Picking;¿Los pallets están en las áreas demarcadas?;Pintar sectores de acomodo de las paletas que no estan la ruma ;Pendiente
-Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;Gestión de pinzones y alarma para aves;Pendiente
+Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;Gestión de pinzones y alarma para aves;Cerrada
 Yacuiba;General;Si aplica, ¿los productos no conformes dentro del area, se encuentran bloqueados de acuerdo a la politica de bloqueo?;Gestionar el envío o derrame de la gaseosa de 2.5 litros que no entra en la jaula PRI;Pendiente
 Riberalta;Estiba;¿Estan funcionando correctamente los termometros del almacen?;no esta funcional.................................................................;Cerrada
 Tarija;General;Si aplica, ¿los productos no conformes dentro del area, se encuentran bloqueados de acuerdo a la politica de bloqueo?;Colocar candado a la Traspaleta y aviso de SAP al letrero;Pendiente
 Tarija;Estiba;¿El piso del almacén está limpio y sin basura?;Falta de limpieza en bodega 3;Pendiente
-Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;Ya se tiene fecha de instalación de alarma para aves;Pendiente
-Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;Gestión de alarme contra aves;Pendiente
+Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;Ya se tiene fecha de instalación de alarma para aves;Cerrada
+Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;Gestión de alarme contra aves;Cerrada
 El Alto;Estiba;¿Los pallets de madera están en buenas condiciones (sin roturas)?;hacer el plan de separación de paletas viejas ;Pendiente
 Cochabamba;Reempaque;¿Todos los productos en la estantería están dentro del plazo de comercialización?;Llevar la budweiser 269 ..zuskfnnfkakvkkaisowkvw;Cerrada
 Riberalta;Estiba;¿Todos los pallets están en las áreas demarcadas?;...................................................................................;Pendiente
@@ -91,17 +91,17 @@ Yacuiba;Reempaque;¿Los productos están organizados en las áreas demarcadas?;S
 Yacuiba;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;El candado no estaba asegurado;Pendiente
 Yacuiba;Picking;¿Los pallets están en las áreas demarcadas?;Reubicar paletas vacías que se encuentran fuera de picking;Cerrada
 Yacuiba;Estiba;¿Los pallets estan identificados (SKU, Fecha de vencimiento, lote, etc)?;Falta identificar algunas paletas de PT;Cerrada
-Montero;Picking;¿Los productos están limpios, sin presencia de polvo?;Se indicó a personal de limpieza que se desempolve el producto en picking;Pendiente
-Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;Instalación de alarmas para aves;Pendiente
-Montero;Picking;¿Los pallets están libres de fugas, botellas rotas, microperforaciones o productos dañados?;Llevar producto de picking a reempaque por daño en empaque secundario;Pendiente
-Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;Instalación de alarmas para palomas;Pendiente
+Montero;Picking;¿Los productos están limpios, sin presencia de polvo?;Se indicó a personal de limpieza que se desempolve el producto en picking;Cerrada
+Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;Instalación de alarmas para aves;Cerrada
+Montero;Picking;¿Los pallets están libres de fugas, botellas rotas, microperforaciones o productos dañados?;Llevar producto de picking a reempaque por daño en empaque secundario;Cerrada
+Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;Instalación de alarmas para palomas;Cerrada
 El Alto;Estiba;¿El piso del almacén está limpio y sin basura?;Reeforzar la limpieza del la bodega ;Pendiente
 El Alto;Estiba;¿Los pallets de madera están en buenas condiciones (sin roturas)?;Segrar los palets viejos con la directa ;Pendiente
 Yacuiba;Estiba;¿El piso del almacén está limpio y sin basura?;Culminar 5s en bodega al finalizar las cargas;Cerrada
-Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;Instalación de alarmar para aves ;Pendiente
-Montero;Picking;¿Los pallets están libres de fugas, botellas rotas, microperforaciones o productos dañados?;Enviar producto con envase secundario dañado a reempaque;Pendiente
-Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;Instalación de alarma para aves y fumigación para los grillos;Pendiente
-Montero;Estiba;¿Los pallets están libres de fugas, botellas rotas, microperforaciones o productos dañados?;Pallet dañado de corona, enviar a picking;Pendiente
+Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;Instalación de alarmar para aves ;Cerrada
+Montero;Picking;¿Los pallets están libres de fugas, botellas rotas, microperforaciones o productos dañados?;Enviar producto con envase secundario dañado a reempaque;Cerrada
+Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;Instalación de alarma para aves y fumigación para los grillos;Cerrada
+Montero;Estiba;¿Los pallets están libres de fugas, botellas rotas, microperforaciones o productos dañados?;Pallet dañado de corona, enviar a picking;Cerrada
 Tarija;Picking;¿Los productos están limpios, sin presencia de polvo?;Gestionar la limpieza diaria de las paletas de SKU de picking;Pendiente
 Tarija;Estiba;¿Todos los pallets están alineados y sin inclinación?;Repaletizar la oriental mirinda;Pendiente
 Tarija;Reempaque;¿El área de reempaque está libre de plagas y mosquitos?;Derrame de la jaula de derrame;Pendiente
@@ -113,8 +113,10 @@ Cobija;Estiba;¿Todos los pallets están en las áreas demarcadas?;Demarcar el a
 Yacuiba;Estiba;¿Los productos están limpios, sin presencia de polvo?;Reforzar el cierre de bodega cuando no se tenga ciruclación de montacargas ;Cerrada
 El Alto;Picking;¿Los pallets de madera están en buenas condiciones (sin roturas) en el Picking?;Seguimos en el pla de separar las paletas de madera ;Pendiente
 Yacuiba;Picking;¿El piso del área de Picking está limpio y sin basura?;Realizar la limpieza del picking y que quede libre de film strech vacío;Cerrada
-Yacuiba;Reempaque;¿El área de reempaque está limpia?;REalizar 5s en zona de reempaque, sacando las unidades pinchadas;Pendiente
+Yacuiba;Reempaque;¿El área de reempaque está limpia?;REalizar 5s en zona de reempaque, sacando las unidades pinchadas;Cerrada
 Sucre;Estiba;¿Los productos están limpios, sin presencia de polvo?;Ejecutar limpieza maximo hasta el 2 de diciembre;Pendiente
-Yacuiba;Estiba;¿Todos los pallets están en las áreas demarcadas?;Se tiene paletas fuera de lugar apilados;Pendiente
-Yacuiba;General;Si aplica, ¿los productos no conformes dentro del area, se encuentran bloqueados de acuerdo a la politica de bloqueo?;Colocar trabapaletas y cartel a todos los PRI.;Pendiente
+Yacuiba;Estiba;¿Todos los pallets están en las áreas demarcadas?;Se tiene paletas fuera de lugar apilados;Cerrada
+Yacuiba;General;Si aplica, ¿los productos no conformes dentro del area, se encuentran bloqueados de acuerdo a la politica de bloqueo?;Colocar trabapaletas y cartel a todos los PRI.;Cerrada
 Yacuiba;Reempaque;¿El área de reempaque está libre de tijeras, cuchillos o herramientas inadecuadas para el corte?;Retirar tijera de reempaque. Gestionar cortador de film para reempaque.;Pendiente
+Riberalta;Reempaque;¿Los productos están organizados en las áreas demarcadas?;FALTA DEMARCAR EN PISO;Pendiente
+Riberalta;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;NO SE TIENE BIOMETRICO DE ACCESO;Pendiente

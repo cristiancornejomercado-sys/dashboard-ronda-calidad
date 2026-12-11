@@ -120,3 +120,9 @@ Yacuiba;General;Si aplica, ¿los productos no conformes dentro del area, se encu
 Yacuiba;Reempaque;¿El área de reempaque está libre de tijeras, cuchillos o herramientas inadecuadas para el corte?;Retirar tijera de reempaque. Gestionar cortador de film para reempaque.;Pendiente
 Riberalta;Reempaque;¿Los productos están organizados en las áreas demarcadas?;FALTA DEMARCAR EN PISO;Pendiente
 Riberalta;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;NO SE TIENE BIOMETRICO DE ACCESO;Pendiente
+Tarija;Estiba;¿El piso del almacén está limpio y sin basura?;Realizar el barrido correspondiente con el responsable del área ;Pendiente
+Tarija;Estiba;¿Los pallets estan identificados (SKU, Fecha de vencimiento, lote, etc)?;Colocar letreros a los SKU's ;Pendiente
+Yacuiba;General;Si aplica, ¿los productos no conformes dentro del area, se encuentran bloqueados de acuerdo a la politica de bloqueo?;Gestionar derrame con impuestos. Se tiene la jaula PRI llena y con producto no conforme fuera d ela misma. ;Pendiente
+Yacuiba;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;Gestionar el cierre de la zona de reempaque;Pendiente
+Yacuiba;Reempaque;¿El área de reempaque está limpia?;REalizar 5s en zona de reempaque;Pendiente
+Yacuiba;Reempaque;¿El área de reempaque está libre de plagas y mosquitos?;REalizar 5s en zona de reempaque tirando las latas pinchadas;Pendiente

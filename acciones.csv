@@ -126,3 +126,6 @@ Yacuiba;General;Si aplica, ¿los productos no conformes dentro del area, se encu
 Yacuiba;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;Gestionar el cierre de la zona de reempaque;Pendiente
 Yacuiba;Reempaque;¿El área de reempaque está limpia?;REalizar 5s en zona de reempaque;Pendiente
 Yacuiba;Reempaque;¿El área de reempaque está libre de plagas y mosquitos?;REalizar 5s en zona de reempaque tirando las latas pinchadas;Pendiente
+Yacuiba;General;Si aplica, ¿los productos no conformes dentro del area, se encuentran bloqueados de acuerdo a la politica de bloqueo?;Gestionar jaulas pri móvil por falta de espacio ;Pendiente
+Yacuiba;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;Gestionar movimiento de reempaque en ambiente cerrado;Pendiente
+Yacuiba;Reempaque;¿Los pallets del área de reempaque están separados por tipo de embalaje?;Solicitar No aplica, reempaque pequeño ;Pendiente

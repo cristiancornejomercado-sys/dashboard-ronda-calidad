@@ -1,14 +1,18 @@
 ﻿Site;Área;Pregunta;Cantidad
 Montero;Estiba;¿El área está libre de plagas (insectos, roedores o aves)?;9
 Montero;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;8
+Yacuiba;General;Si aplica, ¿los productos no conformes dentro del area, se encuentran bloqueados de acuerdo a la politica de bloqueo?;5
+Yacuiba;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;4
 Cochabamba;Picking;¿Los productos están limpios, sin presencia de polvo?;3
 Montero;Picking;¿El piso del área de Picking está limpio y sin basura?;3
 Cobija;Picking;¿Los pallets están en las áreas demarcadas?;3
 Cochabamba;Picking;¿Los pallets están en las áreas demarcadas?;3
 Montero;Picking;¿Los productos están limpios, sin presencia de polvo?;3
-Yacuiba;General;Si aplica, ¿los productos no conformes dentro del area, se encuentran bloqueados de acuerdo a la politica de bloqueo?;4
 Riberalta;Reempaque;¿Los productos están organizados en las áreas demarcadas?;3
 Riberalta;Reempaque;¿Los productos están organizados en las áreas demarcadas?;3
+Tarija;Estiba;¿El piso del almacén está limpio y sin basura?;3
+Riberalta;Reempaque;¿Los productos están organizados en las áreas demarcadas?;3
+Tarija;Estiba;¿El piso del almacén está limpio y sin basura?;3
 Montero;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;2
 Oruro;Picking;¿Los pallets están en las áreas demarcadas?;2
 Oruro;Estiba;¿El piso del almacén está limpio y sin basura?;2
@@ -16,17 +20,19 @@ Tarija;Estiba;¿Estan funcionando correctamente los termometros del almacen?;2
 Cobija;Picking;¿Los productos están limpios, sin presencia de polvo?;2
 Cochabamba;Reempaque;¿El área de reempaque está limpia?;2
 Montero;Picking;¿Los pallets están en las áreas demarcadas?;2
-Tarija;Estiba;¿El piso del almacén está limpio y sin basura?;3
 Riberalta;Estiba;¿Los productos están limpios, sin presencia de polvo?;2
 Riberalta;Picking;¿Los pallets están en las áreas demarcadas?;2
 Yacuiba;Picking;¿Los pallets están en las áreas demarcadas?;2
 Cobija;Estiba;¿Todos los pallets están en las áreas demarcadas?;2
-Yacuiba;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;3
 El Alto;Estiba;¿Los pallets de madera están en buenas condiciones (sin roturas)?;2
 Yacuiba;Estiba;¿El piso del almacén está limpio y sin basura?;2
 Montero;Picking;¿Los pallets están libres de fugas, botellas rotas, microperforaciones o productos dañados?;2
 Riberalta;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;2
 Riberalta;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;2
+Tarija;Estiba;¿Los pallets estan identificados (SKU, Fecha de vencimiento, lote, etc)?;2
+Yacuiba;Reempaque;¿El área de reempaque está limpia?;2
+Riberalta;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;2
+Tarija;Estiba;¿Los pallets estan identificados (SKU, Fecha de vencimiento, lote, etc)?;2
 Cochabamba;Reempaque;¿Los productos están organizados en las áreas demarcadas?;1
 Montero;Picking;¿Los pallets de madera están en buenas condiciones (sin roturas) en el Picking?;1
 Montero;Estiba;¿Todos los pallets están alineados y sin inclinación?;1
@@ -54,7 +60,6 @@ Yacuiba;Estiba;¿Estan funcionando correctamente los termometros del almacen?;1
 Potosí;Picking;¿Los productos están limpios, sin presencia de polvo?;1
 Potosí;Estiba;¿Los productos están limpios, sin presencia de polvo?;1
 Tarija;Picking;¿El área de Picking está libre de plagas (insectos, roedores o aves)?;1
-Tarija;Estiba;¿Los pallets estan identificados (SKU, Fecha de vencimiento, lote, etc)?;2
 Montero;Reempaque;¿Todos los productos en la estantería están dentro del plazo de comercialización?;1
 El Alto;Picking;¿Los pallets están en las áreas demarcadas?;1
 Riberalta;Estiba;¿Estan funcionando correctamente los termometros del almacen?;1
@@ -72,15 +77,8 @@ Riberalta;Reempaque;¿El área de reempaque está limpia?;1
 Yacuiba;Estiba;¿Los productos están limpios, sin presencia de polvo?;1
 El Alto;Picking;¿Los pallets de madera están en buenas condiciones (sin roturas) en el Picking?;1
 Yacuiba;Picking;¿El piso del área de Picking está limpio y sin basura?;1
-Yacuiba;Reempaque;¿El área de reempaque está limpia?;2
 Sucre;Estiba;¿Los productos están limpios, sin presencia de polvo?;1
 Yacuiba;Estiba;¿Todos los pallets están en las áreas demarcadas?;1
 Yacuiba;Reempaque;¿El área de reempaque está libre de tijeras, cuchillos o herramientas inadecuadas para el corte?;1
-Riberalta;Reempaque;¿Los productos están organizados en las áreas demarcadas?;3
-Riberalta;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;2
-Tarija;Estiba;¿El piso del almacén está limpio y sin basura?;3
-Tarija;Estiba;¿Los pallets estan identificados (SKU, Fecha de vencimiento, lote, etc)?;2
-Yacuiba;General;Si aplica, ¿los productos no conformes dentro del area, se encuentran bloqueados de acuerdo a la politica de bloqueo?;4
-Yacuiba;Reempaque;¿El área de reempaque es accesible únicamente para personal autorizado?;3
-Yacuiba;Reempaque;¿El área de reempaque está limpia?;2
 Yacuiba;Reempaque;¿El área de reempaque está libre de plagas y mosquitos?;1
+Yacuiba;Reempaque;¿Los pallets del área de reempaque están separados por tipo de embalaje?;1
